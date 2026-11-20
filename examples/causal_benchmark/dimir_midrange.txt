@@ -1,0 +1,15 @@
+# MTG-Causal-RL (arXiv:2605.06066, Appendix K) — Dimir Midrange (Tier 1)
+6 Swamp
+5 Island
+4 Underground River
+4 Shipwreck Marsh
+4 Restless Reef
+4 Preacher of the Schism
+4 Sheoldred, the Apocalypse
+4 Faerie Mastermind
+4 Deep-Cavern Bat
+8 Go for the Throat
+4 Cut Down
+4 Duress
+4 Make Disappear
+1 Memory Deluge

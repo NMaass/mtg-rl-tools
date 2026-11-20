@@ -1,0 +1,14 @@
+# MTG-Causal-RL (arXiv:2605.06066, Appendix K) — Boros Convoke (Tier 2)
+10 Plains
+6 Mountain
+4 Battlefield Forge
+4 Inspiring Vantage
+4 Warden of the Inner Sky
+4 Resolute Reinforcements
+4 Knight-Errant of Eos
+4 Monastery Swiftspear
+4 Phoenix Chick
+4 Heartfire Hero
+4 Play with Fire
+4 Lightning Strike
+4 Monstrous Rage

@@ -1,0 +1,9 @@
+# MTG-Causal-RL (arXiv:2605.06066, Appendix K) — Mono-Red Aggro (Tier 1)
+20 Mountain
+4 Monastery Swiftspear
+4 Heartfire Hero
+4 Slickshot Show-Off
+4 Phoenix Chick
+8 Play with Fire
+8 Lightning Strike
+8 Monstrous Rage

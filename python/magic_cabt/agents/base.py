@@ -165,11 +165,18 @@ def register_agent(name, factory):
 
 
 def make_agent(spec, seed=None):
-    """Build an agent by name (``"random"`` / ``"first"``).
+    """Build an agent by name (``"random"`` / ``"first"`` / ``"heuristic"``)
+    or parameterized checkpoint spec (``"rl:<checkpoint.pt>"``).
 
     ``seed`` seeds any stochastic agent so tournaments and annotations are
     reproducible; deterministic agents ignore it.
     """
+    if isinstance(spec, str) and spec.startswith("rl:"):
+        from magic_cabt.rl.ppo import load_rl_agent
+        return load_rl_agent(spec[3:], seed=seed)
+    if isinstance(spec, str) and spec.startswith("search:"):
+        from magic_cabt.rl.search_agent import load_search_agent
+        return load_search_agent(spec[7:], seed=seed)
     factory = _REGISTRY.get(spec)
     if factory is None:
         raise ValueError(

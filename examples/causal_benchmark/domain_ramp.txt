@@ -1,0 +1,16 @@
+# MTG-Causal-RL (arXiv:2605.06066, Appendix K) — Domain Ramp (Tier 2)
+8 Forest
+4 Plains
+4 Island
+2 Swamp
+2 Mountain
+2 Adarkar Wastes
+2 Underground River
+4 Atraxa, Grand Unifier
+8 Topiary Stomper
+4 Llanowar Elves
+4 Leyline Binding
+4 Up the Beanstalk
+4 Sunfall
+4 Memory Deluge
+4 Go for the Throat

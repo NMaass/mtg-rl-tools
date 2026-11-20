@@ -67,7 +67,7 @@ def play_game(bridge, agents, deck0, deck1, seed=None, max_turns=None,
     while not bridge.finished:
         observation = response["observation"]
         select = observation["select"]
-        seat = select["playerIndex"]
+        seat = resolve_acting_seat(observation, player_names)
         selection = agents[seat].select(observation)
         if not is_legal_selection(selection, select):
             raise IllegalSelectionError(seat, selection, select)
@@ -96,6 +96,28 @@ def play_game(bridge, agents, deck0, deck1, seed=None, max_turns=None,
         "error": None,
         "result": result,
     }
+
+
+def resolve_acting_seat(observation, player_names=DEFAULT_PLAYER_NAMES):
+    """Map an observation's acting player to stable seat index (0 or 1).
+
+    XMage's observation serializer orders ``current.players`` in turn/range
+    order, so ``select.playerIndex`` can rotate between turns even for the
+    same player. Looking up the acting player's ``name`` in ``player_names``
+    recovers the stable seat index while falling back to ``select.playerIndex``
+    when names are absent (e.g., minimal unit-test mocks).
+    """
+    select = (observation or {}).get("select") or {}
+    raw_idx = select.get("playerIndex")
+    current = (observation or {}).get("current") or {}
+    players = current.get("players") or []
+    for player in players:
+        if isinstance(player, dict) and player.get("playerIndex") == raw_idx:
+            name = player.get("name")
+            if name in player_names:
+                return player_names.index(name)
+            break
+    return raw_idx
 
 
 def _winner_seat(result, player_names):

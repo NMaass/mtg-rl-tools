@@ -57,6 +57,9 @@ magic-cabt-compare-suite = "magic_cabt.analysis.suite:main"
 magic-cabt-train-jepa = "magic_cabt.training.train_reliable:main"
 magic-cabt-train-information-state = "magic_cabt.training.train_information_state_cli:main"
 magic-cabt-train-belief-state = "magic_cabt.training.train_belief_state_cli:main"
+magic-cabt-train-ppo = "magic_cabt.rl.train_ppo:main"
+magic-cabt-eval-wizard = "magic_cabt.rl.eval_wizard:main"
+magic-cabt-battle = "magic_cabt.play.local_battle:main"
 magic-cabt-research = "magic_cabt.research.cli:main"
 
 # Adjacent/parked product and cross-task work. Substantial future changes should

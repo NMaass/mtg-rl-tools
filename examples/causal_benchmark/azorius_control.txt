@@ -1,0 +1,12 @@
+# MTG-Causal-RL (arXiv:2605.06066, Appendix K) — Azorius Control (Tier 1)
+6 Plains
+6 Island
+4 Adarkar Wastes
+4 Restless Anchorage
+4 Deserted Beach
+4 Haughty Djinn
+8 No More Lies
+4 Make Disappear
+8 Memory Deluge
+8 Sunfall
+4 The Wandering Emperor
