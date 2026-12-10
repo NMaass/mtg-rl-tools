@@ -1,0 +1,716 @@
+[
+  {
+    "id": "SRC-001",
+    "title": "rliable evaluation methodology",
+    "url": "https://agarwl.github.io/rliable/",
+    "verification": "Primary project inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "H07",
+      "E01",
+      "E02"
+    ]
+  },
+  {
+    "id": "SRC-002",
+    "title": "Pointer Networks",
+    "url": "https://arxiv.org/abs/1506.03134",
+    "verification": "Primary paper inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "I04",
+      "P03"
+    ]
+  },
+  {
+    "id": "SRC-003",
+    "title": "Adaptive Computation Time",
+    "url": "https://arxiv.org/abs/1603.08983",
+    "verification": "Primary paper inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "A04"
+    ]
+  },
+  {
+    "id": "SRC-004",
+    "title": "Expert Iteration",
+    "url": "https://arxiv.org/abs/1705.08439",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "S03"
+    ]
+  },
+  {
+    "id": "SRC-005",
+    "title": "arxiv.org/abs/1706.03741",
+    "url": "https://arxiv.org/abs/1706.03741",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "H05",
+      "H06",
+      "P06"
+    ]
+  },
+  {
+    "id": "SRC-006",
+    "title": "AWAC",
+    "url": "https://arxiv.org/abs/2006.09359",
+    "verification": "Primary paper inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "P07"
+    ]
+  },
+  {
+    "id": "SRC-007",
+    "title": "ReBeL",
+    "url": "https://arxiv.org/abs/2007.13544",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "S01",
+      "S04",
+      "S06"
+    ]
+  },
+  {
+    "id": "SRC-008",
+    "title": "Unbiased asymmetric RL under partial observability",
+    "url": "https://arxiv.org/abs/2105.11674",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "L03",
+      "A01",
+      "M04"
+    ]
+  },
+  {
+    "id": "SRC-009",
+    "title": "Implicit Q-Learning",
+    "url": "https://arxiv.org/abs/2110.06169",
+    "verification": "Primary paper inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "P07"
+    ]
+  },
+  {
+    "id": "SRC-010",
+    "title": "ByteRL / Legends of Code and Magic",
+    "url": "https://arxiv.org/abs/2303.04096",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "L04"
+    ]
+  },
+  {
+    "id": "SRC-011",
+    "title": "Generalized card representations for Magic",
+    "url": "https://arxiv.org/abs/2407.05879",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "M01",
+      "M02",
+      "E05"
+    ]
+  },
+  {
+    "id": "SRC-012",
+    "title": "Reevaluating policy gradients in imperfect-information games",
+    "url": "https://arxiv.org/abs/2502.08938",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "L02",
+      "L04"
+    ]
+  },
+  {
+    "id": "SRC-013",
+    "title": "Loop, Think, and Generalize",
+    "url": "https://arxiv.org/abs/2604.07822",
+    "verification": "Primary paper inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "A03",
+      "A04"
+    ]
+  },
+  {
+    "id": "SRC-014",
+    "title": "Looped Actor",
+    "url": "https://arxiv.org/abs/2609.37432",
+    "verification": "Primary paper inspected; MTG adaptation remains a hypothesis",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "A02"
+    ]
+  },
+  {
+    "id": "SRC-015",
+    "title": "Tiny Recursive Models",
+    "url": "https://arxiv.org/html/2510.04871v1",
+    "verification": "Primary paper inspected; puzzle results do not establish MTG skill",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "A03"
+    ]
+  },
+  {
+    "id": "SRC-016",
+    "title": "MTG causal RL benchmark",
+    "url": "https://arxiv.org/html/2605.06066v1",
+    "verification": "Primary paper inspected in methods review; proxy value is not measured true win probability",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "M02",
+      "M03",
+      "M04"
+    ]
+  },
+  {
+    "id": "SRC-017",
+    "title": "Variance-Reduced Policy Optimization",
+    "url": "https://arxiv.org/html/2605.19235v1",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "L01",
+      "L02"
+    ]
+  },
+  {
+    "id": "SRC-018",
+    "title": "Ataraxos: scalable imperfect-information decision making",
+    "url": "https://arxiv.org/pdf/2511.07312",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "SRC-019",
+    "title": "Ataraxos Dou Dizhu code",
+    "url": "https://github.com/AtaraxosAI/doudizhu",
+    "verification": "Primary repository inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "SRC-020",
+    "title": "github.com/GregorStocks/mage-bench",
+    "url": "https://github.com/GregorStocks/mage-bench",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "D01"
+    ]
+  },
+  {
+    "id": "SRC-021",
+    "title": "Mage-bench architecture",
+    "url": "https://github.com/GregorStocks/mage-bench/blob/master/doc/architecture.md",
+    "verification": "Primary documentation inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D06"
+    ]
+  },
+  {
+    "id": "SRC-022",
+    "title": "github.com/WillWroble/MageZero",
+    "url": "https://github.com/WillWroble/MageZero",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "P08"
+    ]
+  },
+  {
+    "id": "SRC-023",
+    "title": "Looped Actor implementation",
+    "url": "https://github.com/camail-official/LoopedActor",
+    "verification": "Primary repository inspected; not locally run",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "A02",
+      "A04"
+    ]
+  },
+  {
+    "id": "SRC-024",
+    "title": "github.com/cderickson/MTGO-Tracker",
+    "url": "https://github.com/cderickson/MTGO-Tracker",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "D02",
+      "D04",
+      "D06"
+    ]
+  },
+  {
+    "id": "SRC-025",
+    "title": "DraftZero current repository",
+    "url": "https://github.com/danieljbrooks/draft-zero",
+    "verification": "Current primary source inspected; source-reported results only",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D01",
+      "E04"
+    ]
+  },
+  {
+    "id": "SRC-026",
+    "title": "DraftZero gameplay-data audit",
+    "url": "https://github.com/danieljbrooks/draft-zero/blob/main/docs/008-gameplay-data.md",
+    "verification": "Primary audit inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D03",
+      "R01",
+      "R05"
+    ]
+  },
+  {
+    "id": "SRC-027",
+    "title": "github.com/danieljbrooks/draft-zero/blob/main/docs/018-experiment4-run-log.md",
+    "url": "https://github.com/danieljbrooks/draft-zero/blob/main/docs/018-experiment4-run-log.md",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "R01"
+    ]
+  },
+  {
+    "id": "SRC-028",
+    "title": "DraftZero imitation-learning report",
+    "url": "https://github.com/danieljbrooks/draft-zero/blob/main/docs/019-imitation-learning-report.md",
+    "verification": "Primary report inspected; artifacts not locally reproduced",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D05",
+      "R01",
+      "R03"
+    ]
+  },
+  {
+    "id": "SRC-029",
+    "title": "DraftZero tagged Arena decision parser",
+    "url": "https://github.com/danieljbrooks/draft-zero/blob/v0.1.0/src/draftzero/gameplay/arena.py",
+    "verification": "Tagged source inspected through GitHub connector",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D04"
+    ]
+  },
+  {
+    "id": "SRC-030",
+    "title": "github.com/danieljbrooks/draft-zero/blob/v0.1.0/src/draftzero/gameplay/statespec.py",
+    "url": "https://github.com/danieljbrooks/draft-zero/blob/v0.1.0/src/draftzero/gameplay/statespec.py",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "R04"
+    ]
+  },
+  {
+    "id": "SRC-031",
+    "title": "DraftZero tagged turn reconstruction",
+    "url": "https://github.com/danieljbrooks/draft-zero/blob/v0.1.0/src/draftzero/gameplay/turnreplay.py",
+    "verification": "Tagged source inspected through GitHub connector",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "R01",
+      "R02",
+      "R03"
+    ]
+  },
+  {
+    "id": "SRC-032",
+    "title": "MTGArena Game Extractor",
+    "url": "https://github.com/gmfricke/MTGArena_Game_Extractor",
+    "verification": "Primary repository inspected; parser not run locally",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D02",
+      "D04"
+    ]
+  },
+  {
+    "id": "SRC-033",
+    "title": "github.com/jackmaiorino/spellbench",
+    "url": "https://github.com/jackmaiorino/spellbench",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "D06",
+      "R04"
+    ]
+  },
+  {
+    "id": "SRC-034",
+    "title": "github.com/magefree/mage",
+    "url": "https://github.com/magefree/mage",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "D02",
+      "R04"
+    ]
+  },
+  {
+    "id": "SRC-035",
+    "title": "github.com/mtg-kernel/mtg-kernel",
+    "url": "https://github.com/mtg-kernel/mtg-kernel",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "M01"
+    ]
+  },
+  {
+    "id": "SRC-036",
+    "title": "github.com/nathanlct/IIG-RL-Benchmark",
+    "url": "https://github.com/nathanlct/IIG-RL-Benchmark",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "L02"
+    ]
+  },
+  {
+    "id": "SRC-037",
+    "title": "github.com/rconroy293/mtga-log-client",
+    "url": "https://github.com/rconroy293/mtga-log-client",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "D04",
+      "D07"
+    ]
+  },
+  {
+    "id": "SRC-038",
+    "title": "github.com/wingedsheep/argentum-engine",
+    "url": "https://github.com/wingedsheep/argentum-engine",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "A05"
+    ]
+  },
+  {
+    "id": "SRC-039",
+    "title": "Glimmer MTG benchmark",
+    "url": "https://glimmerindex.com/bench/mtg",
+    "verification": "Primary benchmark inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "A05"
+    ]
+  },
+  {
+    "id": "SRC-040",
+    "title": "Argentum P1 model card",
+    "url": "https://huggingface.co/chrismaghuhn/argentum-p1",
+    "verification": "Primary release inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "P08",
+      "E04"
+    ]
+  },
+  {
+    "id": "SRC-041",
+    "title": "DraftZero older Foundations experiment",
+    "url": "https://huggingface.co/danbrooks/draftzero-fdn-exp1",
+    "verification": "Primary release inspected; superseded as a complete project overview",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D05"
+    ]
+  },
+  {
+    "id": "SRC-042",
+    "title": "Normalized 17Lands corpus",
+    "url": "https://huggingface.co/datasets/TrevorJS/17lands-corpus",
+    "verification": "Dataset card and displayed sample inspected; bulk corpus not downloaded",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D01",
+      "D05",
+      "R05"
+    ]
+  },
+  {
+    "id": "SRC-043",
+    "title": "ics.uci.edu/~dechter/courses/ics-295/winter-2018/papers/Sutton-Precup-Singh-AIJ99.pdf",
+    "url": "https://ics.uci.edu/~dechter/courses/ics-295/winter-2018/papers/Sutton-Precup-Singh-AIJ99.pdf",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "M06"
+    ]
+  },
+  {
+    "id": "SRC-044",
+    "title": "Spellbench Pauper ladder",
+    "url": "https://jackmaiorino.github.io/spellbench/b/pauper-ladder-v3/",
+    "verification": "Primary benchmark inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "S02"
+    ]
+  },
+  {
+    "id": "SRC-045",
+    "title": "Spellbench model descriptions",
+    "url": "https://jackmaiorino.github.io/spellbench/models.html",
+    "verification": "Primary benchmark inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "E04"
+    ]
+  },
+  {
+    "id": "SRC-046",
+    "title": "Penny Dreadful public game logs",
+    "url": "https://logs.pennydreadfulmagic.com/",
+    "verification": "One public match inspected; broader corpus not downloaded",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D06"
+    ]
+  },
+  {
+    "id": "SRC-047",
+    "title": "Penny Dreadful example match",
+    "url": "https://logs.pennydreadfulmagic.com/match/291310914/",
+    "verification": "Primary public sequence inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": []
+  },
+  {
+    "id": "SRC-048",
+    "title": "Mage-bench purpose and limits",
+    "url": "https://mage-bench.com/docs/about/",
+    "verification": "Primary documentation inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "E04"
+    ]
+  },
+  {
+    "id": "SRC-049",
+    "title": "Wizards Arena detailed-log instructions",
+    "url": "https://mtgarena-support.wizards.com/hc/en-us/articles/360000726823-Creating-Log-Files-on-PC-Mac-Steam",
+    "verification": "Official support source inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D02",
+      "D03"
+    ]
+  },
+  {
+    "id": "SRC-050",
+    "title": "Thinker: Learning to Plan and Act",
+    "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/4761fab863f0900d90cf601fce6d5155-Abstract-Conference.html",
+    "verification": "Primary paper inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "S05",
+      "A06"
+    ]
+  },
+  {
+    "id": "SRC-051",
+    "title": "people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf",
+    "url": "https://people.eecs.berkeley.edu/~russell/papers/icml99-shaping.pdf",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "H06"
+    ]
+  },
+  {
+    "id": "SRC-052",
+    "title": "Student of Games",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10651118/",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "S04",
+      "S06"
+    ]
+  },
+  {
+    "id": "SRC-053",
+    "title": "proceedings.mlr.press/r10/judah12a.html",
+    "url": "https://proceedings.mlr.press/r10/judah12a.html",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "H02",
+      "H08"
+    ]
+  },
+  {
+    "id": "SRC-054",
+    "title": "proceedings.mlr.press/v139/warrington21a.html",
+    "url": "https://proceedings.mlr.press/v139/warrington21a.html",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "H01",
+      "H04"
+    ]
+  },
+  {
+    "id": "SRC-055",
+    "title": "DAgger",
+    "url": "https://proceedings.mlr.press/v15/ross11a.html",
+    "verification": "Primary paper inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "H03",
+      "P02",
+      "P05",
+      "S03",
+      "M05"
+    ]
+  },
+  {
+    "id": "SRC-056",
+    "title": "proceedings.mlr.press/v162/beliaev22a.html",
+    "url": "https://proceedings.mlr.press/v162/beliaev22a.html",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "H05"
+    ]
+  },
+  {
+    "id": "SRC-057",
+    "title": "ACCEL curriculum learning",
+    "url": "https://proceedings.mlr.press/v162/parker-holder22a.html",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "M05"
+    ]
+  },
+  {
+    "id": "SRC-058",
+    "title": "ThriftyDAgger",
+    "url": "https://proceedings.mlr.press/v164/hoque22a.html",
+    "verification": "Primary paper inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "H02",
+      "H03",
+      "H08",
+      "P05"
+    ]
+  },
+  {
+    "id": "SRC-059",
+    "title": "Informed asymmetric actor-critic",
+    "url": "https://proceedings.mlr.press/v306/ebi26a.html",
+    "verification": "Primary paper inspected in methods review",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "L03",
+      "A01",
+      "M03"
+    ]
+  },
+  {
+    "id": "SRC-060",
+    "title": "On-policy expert corrections",
+    "url": "https://proceedings.mlr.press/v306/lauffer26a.html",
+    "verification": "Primary paper inspected; different task domain",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "H03",
+      "H04",
+      "P05"
+    ]
+  },
+  {
+    "id": "SRC-061",
+    "title": "Universal Transformers",
+    "url": "https://research.google/pubs/universal-transformers/",
+    "verification": "Primary publication page inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "A02"
+    ]
+  },
+  {
+    "id": "SRC-062",
+    "title": "stephen-c.com/projects/thinker/",
+    "url": "https://stephen-c.com/projects/thinker/",
+    "verification": "Additional primary-reading lead; verify availability and contents before relying on it",
+    "consulted_date": null,
+    "tasks": [
+      "S05",
+      "A06"
+    ]
+  },
+  {
+    "id": "SRC-063",
+    "title": "Temporal abstraction and options",
+    "url": "https://web.eecs.umich.edu/~baveja/Options.html",
+    "verification": "Author publication page inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "I05",
+      "L01",
+      "M06"
+    ]
+  },
+  {
+    "id": "SRC-064",
+    "title": "Policy-invariant reward shaping",
+    "url": "https://wordpress.andrewng.org/index.php/publication/policy-invariance-under-reward-transformations-theory-and-application-to-reward-shaping/",
+    "verification": "Author publication page inspected",
+    "consulted_date": "2026-12-10",
+    "tasks": []
+  },
+  {
+    "id": "SRC-065",
+    "title": "17Lands FAQ and data-access guidance",
+    "url": "https://www.17lands.com/faq",
+    "verification": "Official source retrieved through search",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D07"
+    ]
+  },
+  {
+    "id": "SRC-066",
+    "title": "17Lands public datasets",
+    "url": "https://www.17lands.com/public_datasets",
+    "verification": "Official release lead; inspect selected file/schema before ingestion",
+    "consulted_date": "2026-12-10",
+    "tasks": [
+      "D01",
+      "D05",
+      "D07",
+      "R02",
+      "R05"
+    ]
+  }
+]

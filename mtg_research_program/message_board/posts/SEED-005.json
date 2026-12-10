@@ -1,0 +1,32 @@
+{
+  "id": "SEED-005",
+  "created_date": "2026-12-10",
+  "author": "Research synthesis",
+  "type": "finding",
+  "task_ids": [
+    "D06",
+    "H03",
+    "A05"
+  ],
+  "title": "Mage-bench logs are correction candidates rather than expert labels",
+  "claim": "Mage-bench documents model trajectories and the limitations of its gameplay and automatic analysis.",
+  "evidence_status": "source_reported",
+  "evidence": [
+    {
+      "url": "https://mage-bench.com/docs/about/",
+      "artifact_path": null,
+      "sha256": null
+    },
+    {
+      "url": "https://github.com/GregorStocks/mage-bench/blob/master/doc/architecture.md",
+      "artifact_path": null,
+      "sha256": null
+    }
+  ],
+  "limitations": "Actor-view construction and independent strategic judgment are still required.",
+  "downstream_consequence": "Use qualified model mistakes in a blind review queue.",
+  "requested_decision": "Coordinator to scope the linked tasks; no method is promoted by this note.",
+  "reply_to": null,
+  "supersedes": null,
+  "review_status": "Source note; not a local experimental result"
+}

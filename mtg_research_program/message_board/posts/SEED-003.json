@@ -1,0 +1,32 @@
+{
+  "id": "SEED-003",
+  "created_date": "2026-12-10",
+  "author": "Research synthesis",
+  "type": "finding",
+  "task_ids": [
+    "D02",
+    "D04",
+    "R04"
+  ],
+  "title": "A decision-oriented Arena parser is a concrete starting point",
+  "claim": "DraftZero includes a tagged raw-log parser; compare it with the readable game extractor on one voluntarily supplied capture.",
+  "evidence_status": "source_reported",
+  "evidence": [
+    {
+      "url": "https://github.com/danieljbrooks/draft-zero/blob/v0.1.0/src/draftzero/gameplay/arena.py",
+      "artifact_path": null,
+      "sha256": null
+    },
+    {
+      "url": "https://github.com/gmfricke/MTGArena_Game_Extractor",
+      "artifact_path": null,
+      "sha256": null
+    }
+  ],
+  "limitations": "A parser implementation is not proof of complete current-client coverage.",
+  "downstream_consequence": "Preserve raw logs and report request/response and state gaps before scaling collection.",
+  "requested_decision": "Coordinator to scope the linked tasks; no method is promoted by this note.",
+  "reply_to": null,
+  "supersedes": null,
+  "review_status": "Source note; not a local experimental result"
+}

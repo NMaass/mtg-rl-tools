@@ -1,0 +1,15 @@
+{
+  "intervention_id": null,
+  "source_game_id": null,
+  "root_id": null,
+  "partition": "training",
+  "actor_view_hash": null,
+  "start_controller": null,
+  "end_controller": null,
+  "human_time_cap_seconds": null,
+  "termination_event": null,
+  "conditional_intention": null,
+  "decision_records": [],
+  "assisted_outcome": null,
+  "autonomous_benchmark_eligible": false
+}

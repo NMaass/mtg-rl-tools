@@ -1,0 +1,27 @@
+{
+  "id": "SEED-002",
+  "created_date": "2026-12-10",
+  "author": "Research synthesis",
+  "type": "finding",
+  "task_ids": [
+    "R01",
+    "R02",
+    "R03"
+  ],
+  "title": "A matching turn endpoint need not identify the original decision",
+  "claim": "Several legal histories may explain one turn summary. Reconstruction-compatible choices and expert-endorsed choices are different label types.",
+  "evidence_status": "inference",
+  "evidence": [
+    {
+      "url": "https://github.com/danieljbrooks/draft-zero/blob/v0.1.0/src/draftzero/gameplay/turnreplay.py",
+      "artifact_path": null,
+      "sha256": null
+    }
+  ],
+  "limitations": "Fidelity and ambiguity still need measurement on exact traces.",
+  "downstream_consequence": "Run the erase-and-reconstruct calibration and fresh confirmation protocol.",
+  "requested_decision": "Coordinator to scope the linked tasks; no method is promoted by this note.",
+  "reply_to": null,
+  "supersedes": null,
+  "review_status": "Source note; not a local experimental result"
+}

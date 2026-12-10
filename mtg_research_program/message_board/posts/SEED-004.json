@@ -1,0 +1,27 @@
+{
+  "id": "SEED-004",
+  "created_date": "2026-12-10",
+  "author": "Research synthesis",
+  "type": "finding",
+  "task_ids": [
+    "D01",
+    "D05",
+    "R05"
+  ],
+  "title": "Normalized public replay data is available for sampling",
+  "claim": "The TrevorJS corpus packages public 17Lands records into normalized Parquet tables. Its card and displayed sample are useful discovery evidence.",
+  "evidence_status": "source_reported",
+  "evidence": [
+    {
+      "url": "https://huggingface.co/datasets/TrevorJS/17lands-corpus",
+      "artifact_path": null,
+      "sha256": null
+    }
+  ],
+  "limitations": "The bulk corpus has not been downloaded; reformatting does not restore missing decisions.",
+  "downstream_consequence": "Inspect selected schema and provenance before choosing training targets.",
+  "requested_decision": "Coordinator to scope the linked tasks; no method is promoted by this note.",
+  "reply_to": null,
+  "supersedes": null,
+  "review_status": "Source note; not a local experimental result"
+}

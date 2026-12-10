@@ -1,0 +1,23 @@
+{
+  "id": null,
+  "created_date": null,
+  "author": null,
+  "type": "finding",
+  "task_ids": [],
+  "title": null,
+  "claim": null,
+  "evidence_status": "hypothesis",
+  "evidence": [
+    {
+      "url": null,
+      "artifact_path": null,
+      "sha256": null
+    }
+  ],
+  "limitations": null,
+  "downstream_consequence": null,
+  "requested_decision": null,
+  "reply_to": null,
+  "supersedes": null,
+  "review_status": "Unreviewed"
+}

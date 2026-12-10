@@ -1,0 +1,32 @@
+{
+  "id": "SEED-001",
+  "created_date": "2026-12-10",
+  "author": "Research synthesis",
+  "type": "finding",
+  "task_ids": [
+    "D05",
+    "R01",
+    "E04"
+  ],
+  "title": "Later DraftZero work changes the baseline comparison",
+  "claim": "The later imitation report and current repository warrant inspection alongside the older experiment page. Artifact availability and benchmark qualifications must be checked separately.",
+  "evidence_status": "source_reported",
+  "evidence": [
+    {
+      "url": "https://github.com/danieljbrooks/draft-zero",
+      "artifact_path": null,
+      "sha256": null
+    },
+    {
+      "url": "https://github.com/danieljbrooks/draft-zero/blob/main/docs/019-imitation-learning-report.md",
+      "artifact_path": null,
+      "sha256": null
+    }
+  ],
+  "limitations": "Public author reports; no local reproduction.",
+  "downstream_consequence": "Pin the relevant release and qualify the available assets.",
+  "requested_decision": "Coordinator to scope the linked tasks; no method is promoted by this note.",
+  "reply_to": null,
+  "supersedes": null,
+  "review_status": "Source note; not a local experimental result"
+}

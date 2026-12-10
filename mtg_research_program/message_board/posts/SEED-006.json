@@ -1,0 +1,27 @@
+{
+  "id": "SEED-006",
+  "created_date": "2026-12-10",
+  "author": "Research synthesis",
+  "type": "finding",
+  "task_ids": [
+    "A02",
+    "A03",
+    "A04"
+  ],
+  "title": "Looped policy computation has direct research precedent",
+  "claim": "Looped Actor studies shared-depth policy computation; it is a relevant implementation and control reference.",
+  "evidence_status": "source_reported",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2609.37432",
+      "artifact_path": null,
+      "sha256": null
+    }
+  ],
+  "limitations": "Its reported domains do not demonstrate MTG performance.",
+  "downstream_consequence": "Compare memory and repeated computation separately with matched practical budgets.",
+  "requested_decision": "Coordinator to scope the linked tasks; no method is promoted by this note.",
+  "reply_to": null,
+  "supersedes": null,
+  "review_status": "Source note; not a local experimental result"
+}

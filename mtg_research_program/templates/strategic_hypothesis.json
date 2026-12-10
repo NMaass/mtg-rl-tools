@@ -1,0 +1,17 @@
+{
+  "hypothesis_id": null,
+  "source_root_id": null,
+  "preferred_action": null,
+  "strongest_alternative": null,
+  "observed_facts": [],
+  "expert_beliefs": [],
+  "reason": null,
+  "reversal_condition": null,
+  "plausible_opponent_response": null,
+  "confidence": null,
+  "legal_contrast_to_test": null,
+  "auxiliary_target": null,
+  "reward_change_proposed": false,
+  "falsifying_evidence": null,
+  "evidence_status": "hypothesis"
+}

@@ -1,0 +1,18 @@
+{
+  "program_status": "Draft",
+  "expert_queue_total_proposed": 200,
+  "pilot_included": true,
+  "judgment_allocation": {
+    "training_review_attempts": 120,
+    "development_diagnostics": 40,
+    "blind_repeats": 20,
+    "continuation_followups": 20
+  },
+  "actual_judgments": 0,
+  "expert_minutes_cap": null,
+  "actual_expert_minutes": 0,
+  "compute_usd_cap": null,
+  "actual_compute_usd": 0,
+  "active_tasks": [],
+  "note": "Zero refers to execution of this proposed program, not prior work or preparation of the plan."
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": null,
+  "owner": null,
+  "question": null,
+  "relevant_facts": [],
+  "input_artifacts": [],
+  "versions": {
+    "engine_commit": null,
+    "actor_checkpoint_sha256": null,
+    "observation_schema": null,
+    "action_schema": null,
+    "dataset_manifest": null,
+    "split_manifest": null
+  },
+  "primary_comparison": null,
+  "smallest_worthwhile_effect": null,
+  "budgets": {
+    "wall_hours": null,
+    "compute_usd": null,
+    "simulation_calls": null,
+    "storage_gb": null,
+    "expert_minutes": null
+  },
+  "acceptance": [],
+  "stop_or_pivot": null,
+  "reviewer": null,
+  "downstream_consumers": [],
+  "scope_note": "Template only; fill missing values before dispatch."
+}

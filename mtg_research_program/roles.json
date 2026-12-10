@@ -1,0 +1,101 @@
+{
+  "C": {
+    "name": "Coordinator",
+    "purpose": "Scope, interfaces, resource allocation, evidence decisions and concise handoffs.",
+    "facts": [
+      "The supplied campaign is paused; this kit does not resume it.",
+      "Native reproduction, frozen-target wins and transfer are separate objectives.",
+      "A negative, well-supported answer can complete a research task."
+    ]
+  },
+  "D": {
+    "name": "Data acquisition",
+    "purpose": "Find and qualify obtainable data before collection or bulk ingestion.",
+    "facts": [
+      "The main target is constructed play; much public human data is Limited.",
+      "Raw logs, aggregated turns, videos and bot traces support different labels.",
+      "A named private artifact is not a verified available download."
+    ]
+  },
+  "R": {
+    "name": "Reconstruction and provenance",
+    "purpose": "Preserve uncertainty while translating incomplete records into useful supervision.",
+    "facts": [
+      "An endpoint match does not identify an original action history.",
+      "Compatible latent actions are distinct from expert-endorsed acceptable actions.",
+      "Exact-log calibration and untouched confirmation need separate game roots."
+    ]
+  },
+  "I": {
+    "name": "State and action interfaces",
+    "purpose": "Make legal information and all supported strategic choices available to the actor.",
+    "facts": [
+      "Audit each deployed input path, not only one exported representation.",
+      "Legally remembered facts are distinct from hypothetical simulation results.",
+      "Action grammar changes must preserve timing, payments and joint probability semantics."
+    ]
+  },
+  "H": {
+    "name": "Expert collaboration",
+    "purpose": "Convert Nick’s limited attention into reusable, uncertainty-aware teaching.",
+    "facts": [
+      "Use one consolidated queue and one expert-time ledger.",
+      "The pilot counts inside the proposed cumulative 200 judgments.",
+      "Initial judgments must be blind to model advice, future outcomes and hidden opponent facts."
+    ]
+  },
+  "P": {
+    "name": "Policy learning",
+    "purpose": "Test whether trustworthy decisions can improve a compact policy.",
+    "facts": [
+      "The old five demonstrations are a small trajectory sample, not hundreds of independent games.",
+      "Keep the unchanged compact scorer as a control.",
+      "Pass accuracy and imitation fit do not establish game-playing strength."
+    ]
+  },
+  "L": {
+    "name": "RL and credit",
+    "purpose": "Isolate reward propagation, critic quality, population effects and scaling.",
+    "facts": [
+      "Mechanical decision count can distort apparent strategic horizon.",
+      "More optimizer steps are not more independent experience.",
+      "Privileged critic information must never enter the actor."
+    ]
+  },
+  "S": {
+    "name": "Beliefs and planning",
+    "purpose": "Generate better choices using fair-information search and exact simulation.",
+    "facts": [
+      "Baseline beliefs and search can use the existing frozen policy.",
+      "Teacher qualification may be local; broad promotion still needs fresh full games.",
+      "Equal-call and equal-wall-time comparisons answer different questions."
+    ]
+  },
+  "A": {
+    "name": "Architecture",
+    "purpose": "Test memory, repeated computation and planning mechanisms independently.",
+    "facts": [
+      "Memory across decisions is different from loops within a decision.",
+      "More loops and stable logits do not guarantee correctness.",
+      "Exact simulation remains the default; latent models need a concrete scoped hypothesis."
+    ]
+  },
+  "M": {
+    "name": "Semantics and strategy",
+    "purpose": "Learn compositional rules, conditional plans and resource values.",
+    "facts": [
+      "Expert explanations are hypotheses with conditions and exceptions.",
+      "Auxiliary concepts are distinct from the game’s reward objective.",
+      "Synthetic tactical success needs transfer checks in natural games."
+    ]
+  },
+  "E": {
+    "name": "Evaluation",
+    "purpose": "Protect interpretable comparisons, independent evidence and reproducibility.",
+    "facts": [
+      "Related decisions and branches are clustered within originating games.",
+      "Inspected diagnostics are development evidence, not a sealed final test.",
+      "Observed 70/100 and a population win probability of 70% are different claims."
+    ]
+  }
+}
