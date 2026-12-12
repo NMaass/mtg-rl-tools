@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "policy": {
+    "use_existing_subscription_or_verified_credits_only": true,
+    "create_cloud_resources": false,
+    "require_budget_before_billable_work": true,
+    "never_fall_back_to_a_different_google_account": true
+  },
+  "workstation": {
+    "access": "tailscale-ssh",
+    "tailscale_cli": "/usr/local/bin/tailscale",
+    "private_override_file": ".compute.local.json",
+    "status": "online-ping-ok-ssh-refused",
+    "host": null,
+    "os": "Windows",
+    "tailscale_ping": "pong-via-derp-ord",
+    "ssh_port_22": "connection-refused",
+    "ssh_user": null
+  },
+  "google_cloud": {
+    "entrypoint": "scripts/personal-gcloud.sh",
+    "gcloud_configuration": "default",
+    "project_id": null,
+    "auth_status": "saved-active-account-but-token-refresh-required",
+    "account_status": "saved-avodah-dev-identity-unverified-as-personal",
+    "adc_path": "~/.config/gcloud/application_default_credentials.json",
+    "note": "Use --configuration=default explicitly. Do not use la-ag. ADC identity has not been verified; do not assume it matches this configuration."
+  },
+  "kaggle": {
+    "cli_installed": true,
+    "cli_version": "2.2.5",
+    "config_dir": "~/.kaggle",
+    "legacy_credential_file": "~/.kaggle/kaggle.json",
+    "legacy_credential_file_present": false,
+    "api_token_file": "~/.kaggle/access_token",
+    "api_token_file_present": false,
+    "oauth_login_supported": true,
+    "account_status": "authenticated",
+    "last_verified": "read-only-kernels-list-succeeded"
+  },
+  "notebooks": {
+    "google_colab_or_workbench": "not-configured-or-verified",
+    "cloud_run": "not-configured; do not create services"
+  },
+  "swarm": {
+    "provider": "opencode-go",
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "model_display_name": "DeepSeek V4.1 Flash 1017",
+    "credential": {
+      "manager": "macOS Keychain via secret CLI",
+      "secret_name": "opencode-go-api-key",
+      "child_environment_variable": "SECRET_VALUE"
+    },
+    "default_concurrency": 12,
+    "training_or_cloud_compute": "paused-unless-explicitly-budgeted"
+  }
+}
