@@ -1,0 +1,29 @@
+{
+  "rank": 9,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Rmy",
+  "creators": [
+    "mekory"
+  ],
+  "final_score": 1200.0,
+  "method_label": "engine-lookahead-ppo",
+  "method_summary": "Engine lookahead transition features with behavioral cloning, value fine-tuning, and PPO.",
+  "writeups": [
+    {
+      "title": "Ogerpon–Hydrapple with Engine Lookahead and Large-Rollout PPO",
+      "subtitle": "Ninth place in the Simulation track with a 7.8M-parameter policy, without MCTS at play time",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1788435877208",
+      "slug": "new-writeup-1788435877208",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 112728,
+      "topic_id": 739256,
+      "authors": "Rmy",
+      "published": "2026-09-03T22:17:39.233Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 5
+    }
+  ]
+}

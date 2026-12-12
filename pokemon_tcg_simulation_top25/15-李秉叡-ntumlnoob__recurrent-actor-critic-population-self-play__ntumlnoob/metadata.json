@@ -1,0 +1,29 @@
+{
+  "rank": 15,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "李秉叡（ntumlnoob）",
+  "creators": [
+    "ntumlnoob"
+  ],
+  "final_score": 1178.0,
+  "method_label": "recurrent-actor-critic-population-self-play",
+  "method_summary": "A 7.5M-parameter recurrent actor–critic trained through distributed population self-play, with separate Slowking and Dragapult specialists.",
+  "writeups": [
+    {
+      "title": "Brief 15th Place Solution",
+      "subtitle": "Training Recurrent Actor–Critic Specialists Through Distributed Population Self-Play",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/writeups/15th-place-solution",
+      "slug": "15th-place-solution",
+      "competition": "pokemon-tcg-ai-battle",
+      "category": "simulation",
+      "writeup_id": 112717,
+      "topic_id": 739241,
+      "authors": "李秉叡（ntumlnoob）",
+      "published": "2026-09-03T15:07:15.937Z",
+      "license": null,
+      "file": "writeup.md",
+      "graphics_count": 1
+    }
+  ]
+}

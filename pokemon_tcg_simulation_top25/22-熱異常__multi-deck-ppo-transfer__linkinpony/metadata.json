@@ -1,0 +1,29 @@
+{
+  "rank": 22,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "熱異常",
+  "creators": [
+    "linkinpony"
+  ],
+  "final_score": 1134.8,
+  "method_label": "multi-deck-ppo-transfer",
+  "method_summary": "One policy trained across several decks learns deck-specific sequencing; the team submitted Hydrapple and Dragapult, drawing on cross-deck transfer.",
+  "writeups": [
+    {
+      "title": "22nd Place: Transferring Knowledge Across Decks and Metagames",
+      "subtitle": " Shared knowledge, specialized strategies, and rapid adaptation in Pokémon TCG",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/22nd-place-transferring-knowledge-across-decks-an",
+      "slug": "22nd-place-transferring-knowledge-across-decks-an",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113903,
+      "topic_id": 741128,
+      "authors": "Sayaka Miki",
+      "published": "2026-09-13T15:03:52.380Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 6
+    }
+  ]
+}

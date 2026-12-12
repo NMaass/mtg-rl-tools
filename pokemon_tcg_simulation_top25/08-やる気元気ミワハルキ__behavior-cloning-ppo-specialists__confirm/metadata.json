@@ -1,0 +1,33 @@
+{
+  "rank": 8,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "やる気元気ミワハルキ",
+  "creators": [
+    "confirm",
+    "masayoshi64",
+    "tomo0608",
+    "cnumber",
+    "harukimiwa"
+  ],
+  "final_score": 1214.2,
+  "method_label": "behavior-cloning-ppo-specialists",
+  "method_summary": "Behavior cloning followed by large-scale PPO self-play and six matchup specialists.",
+  "writeups": [
+    {
+      "title": "[8th Place Solution] Yaruki Genki Miwa Haruki: Generalist-to-Specialist PPO",
+      "subtitle": "273 million games of GPU-accelerated self-play, expert replay reviews, and six matchup specialists behind our Dragapult ex agent",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/8th-place-solution-yaruki-genki-miwa-haruki",
+      "slug": "8th-place-solution-yaruki-genki-miwa-haruki",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113933,
+      "topic_id": 741167,
+      "authors": "c-number, Kohei, tomo0608, masayoshi, HARUKI MIWA",
+      "published": "2026-09-13T17:25:58.090Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 14
+    }
+  ]
+}

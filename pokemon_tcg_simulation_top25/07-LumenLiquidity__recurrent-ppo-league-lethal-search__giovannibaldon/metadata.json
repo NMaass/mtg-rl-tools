@@ -1,0 +1,30 @@
+{
+  "rank": 7,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "LumenLiquidity",
+  "creators": [
+    "giovannibaldon",
+    "pasqualemadd4loni"
+  ],
+  "final_score": 1226.6,
+  "method_label": "recurrent-ppo-league-lethal-search",
+  "method_summary": "Recurrent GRU policy trained with league PPO, action consequence features, and lethal-line search.",
+  "writeups": [
+    {
+      "title": "7th Place Solution for the PTCG AI Battle Challenge Simulation Competition",
+      "subtitle": "Reading the Cards: a Deck-Agnostic Policy Trained by a League of Its Own Exploiters",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/7th-place-solution-for-the-ptcg-ai-battle-challeng",
+      "slug": "7th-place-solution-for-the-ptcg-ai-battle-challeng",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 112729,
+      "topic_id": 739259,
+      "authors": "Giovanni Baldon, Squapale",
+      "published": "2026-09-13T02:31:45.550Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 5
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "rank": 17,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "goonew",
+  "creators": [
+    "goonew"
+  ],
+  "final_score": 1164.6,
+  "method_label": "imitation-ppo-generalist-specialists",
+  "method_summary": "A Transformer generalist learned by imitation then PPO, with deck specialists, a frozen-opponent league, and card-text embeddings.",
+  "writeups": [
+    {
+      "title": " 17th Place Solution: Broad Coverage, Focused Specialists, Complementary Decks",
+      "subtitle": "A 2.56M-parameter Transformer, imitation learning, PFSP self-play PPO, and two decks with complementary matchup profiles",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1789312296888",
+      "slug": "new-writeup-1789312296888",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113915,
+      "topic_id": 741142,
+      "authors": "goonew",
+      "published": "2026-09-13T17:08:06.577Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 9
+    }
+  ]
+}

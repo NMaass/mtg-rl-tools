@@ -1,0 +1,29 @@
+{
+  "rank": 13,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "LiamK",
+  "creators": [
+    "lpkirwin"
+  ],
+  "final_score": 1186.3,
+  "method_label": "self-play-ppo-entity-transformer",
+  "method_summary": "A 2.7M-parameter entity Transformer trained by pure self-play PPO, using one generalist across decks.",
+  "writeups": [
+    {
+      "title": "Liam K - PTCG strategy writeup",
+      "subtitle": "Self-play RL with PPO, 2.7M parameters, single model plays all decks",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/liamk-ptcg-strategy-writeup",
+      "slug": "liamk-ptcg-strategy-writeup",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113180,
+      "topic_id": 740031,
+      "authors": "LiamK",
+      "published": "2026-09-10T05:53:05.690Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 11
+    }
+  ]
+}

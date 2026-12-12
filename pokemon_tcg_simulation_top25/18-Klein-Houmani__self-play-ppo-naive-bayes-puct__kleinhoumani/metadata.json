@@ -1,0 +1,29 @@
+{
+  "rank": 18,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Klein Houmani",
+  "creators": [
+    "kleinhoumani"
+  ],
+  "final_score": 1162.4,
+  "method_label": "self-play-ppo-naive-bayes-puct",
+  "method_summary": "A base PPO Transformer was fine-tuned for 15 archetypes; a naive Bayes deck classifier routes to specialists, with PUCT search at inference.",
+  "writeups": [
+    {
+      "title": "Self-Play Reinforcement Learning for the Pokémon TCG with PPO",
+      "subtitle": "18th place in the Simulation Category with a 1M-parameter transformer, end-of-turn search, and hand-written rules",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1789104797937",
+      "slug": "new-writeup-1789104797937",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113667,
+      "topic_id": 740770,
+      "authors": "Klein Houmani",
+      "published": "2026-09-13T15:24:24.100Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 5
+    }
+  ]
+}

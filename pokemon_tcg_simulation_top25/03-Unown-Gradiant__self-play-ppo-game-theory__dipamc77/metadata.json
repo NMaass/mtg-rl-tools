@@ -1,0 +1,29 @@
+{
+  "rank": 3,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Unown Gradiant",
+  "creators": [
+    "dipamc77"
+  ],
+  "final_score": 1280.5,
+  "method_label": "self-play-ppo-game-theory",
+  "method_summary": "One 4.4M-parameter self-play policy across roughly 500 decks, with game-theoretic deck selection.",
+  "writeups": [
+    {
+      "title": "Solution writeup - Team Unown Gradiant  - All Decks on Hand",
+      "subtitle": "A single self play RL agent, a game theoretic selection system, and lots of training. One policy to play them all.",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/team-unown-gradiant-solution-all-decks-on-hand",
+      "slug": "team-unown-gradiant-solution-all-decks-on-hand",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113920,
+      "topic_id": 741148,
+      "authors": "Dipam Chakraborty",
+      "published": "2026-09-13T16:28:36.790Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 10
+    }
+  ]
+}

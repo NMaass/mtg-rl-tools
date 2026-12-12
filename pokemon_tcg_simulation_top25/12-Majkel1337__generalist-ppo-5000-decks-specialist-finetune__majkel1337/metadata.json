@@ -1,0 +1,29 @@
+{
+  "rank": 12,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Majkel1337",
+  "creators": [
+    "majkel1337"
+  ],
+  "final_score": 1186.4,
+  "method_label": "generalist-ppo-5000-decks-specialist-finetune",
+  "method_summary": "A 20M-parameter Transformer trained with PPO for 11B steps across nearly 5,000 decks, then fine-tuned on each submitted deck with a two-network method.",
+  "writeups": [
+    {
+      "title": "Self-Play RL for the Pokémon TCG: ~12th Place Solution",
+      "subtitle": "Trained a 20M parameter model for 11B steps to play 5000 different PTCG decks.",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1788197347997",
+      "slug": "new-writeup-1788197347997",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 112245,
+      "topic_id": 738482,
+      "authors": "Majkel1337",
+      "published": "2026-09-13T19:49:31.100Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 8
+    }
+  ]
+}

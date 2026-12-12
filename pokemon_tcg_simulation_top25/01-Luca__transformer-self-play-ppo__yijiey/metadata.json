@@ -1,0 +1,29 @@
+{
+  "rank": 1,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Luca",
+  "creators": [
+    "yijiey"
+  ],
+  "final_score": 1398.2,
+  "method_label": "transformer-self-play-ppo",
+  "method_summary": "Four-stage self-play PPO with a Transformer policy and staged deck specialization.",
+  "writeups": [
+    {
+      "title": "Aim to Be a Pokémon Master",
+      "subtitle": "1st-Place Write-up in the PTCG AI Battle Challenge Simulation Track",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1784257142000",
+      "slug": "new-writeup-1784257142000",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 103970,
+      "topic_id": 726913,
+      "authors": "Luca",
+      "published": "2026-07-19T01:34:00.987Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 24
+    }
+  ]
+}

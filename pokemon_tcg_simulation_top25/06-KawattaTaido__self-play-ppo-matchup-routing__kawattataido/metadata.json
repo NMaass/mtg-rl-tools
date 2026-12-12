@@ -1,0 +1,29 @@
+{
+  "rank": 6,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "KawattaTaido",
+  "creators": [
+    "kawattataido"
+  ],
+  "final_score": 1229.5,
+  "method_label": "self-play-ppo-matchup-routing",
+  "method_summary": "Self-play PPO with Bayesian hidden-card estimates and per-matchup policy switching.",
+  "writeups": [
+    {
+      "title": "Seek Inspiration, Not Imitation",
+      "subtitle": "Self-play RL with Bayesian hidden-hand estimation and per-matchup policy switching — 6th place (Slowking / Dragapult ex Dusknoir)",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1787373273295",
+      "slug": "new-writeup-1787373273295",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 111040,
+      "topic_id": 736688,
+      "authors": "KawattaTaido",
+      "published": "2026-09-10T08:56:48.450Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 14
+    }
+  ]
+}

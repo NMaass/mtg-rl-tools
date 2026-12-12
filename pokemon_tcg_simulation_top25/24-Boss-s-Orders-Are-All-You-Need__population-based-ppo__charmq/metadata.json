@@ -1,0 +1,47 @@
+{
+  "rank": 24,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Boss's Orders Are All You Need",
+  "creators": [
+    "charmq",
+    "ymgpalaqs",
+    "almondman0707",
+    "kazukikumegawa"
+  ],
+  "final_score": 1128.5,
+  "method_label": "population-based-ppo",
+  "method_summary": "Population-based PPO with a Transformer ecosystem; both strategy-track and simulation write-ups are archived.",
+  "writeups": [
+    {
+      "title": "Learn, Adapt, Explain: A High-Speed Population-Based AI System for Pokémon TCG",
+      "subtitle": "Small, fast Transformers learn Pokémon TCG through population-based RL, with expert-guided deck design and large-scale matchup evaluation.",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/learn-adapt-explain-population-based-ai-system",
+      "slug": "learn-adapt-explain-population-based-ai-system",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113855,
+      "topic_id": 741060,
+      "authors": "charmq, ymg_aq, アルモンド, Kazuki Kumegawa",
+      "published": "2026-09-13T10:22:53.550Z",
+      "license": "MIT",
+      "file": "writeup-01-strategy.md",
+      "graphics_count": 12
+    },
+    {
+      "title": "[24th Place Solution] A Population-Based Reinforcement Learning Ecosystem",
+      "subtitle": null,
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/writeups/24th-solution-a-population-based-rl-ecosystem",
+      "slug": "24th-solution-a-population-based-rl-ecosystem",
+      "competition": "pokemon-tcg-ai-battle",
+      "category": "simulation",
+      "writeup_id": 113796,
+      "topic_id": 740956,
+      "authors": "charmq, アルモンド, Kazuki Kumegawa, ymg_aq",
+      "published": "2026-09-12T10:02:38.850Z",
+      "license": null,
+      "file": "writeup-02-simulation.md",
+      "graphics_count": 8
+    }
+  ]
+}

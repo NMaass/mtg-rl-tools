@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 496" font-family="'Hiragino Sans','Noto Sans CJK JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52514e"/></marker><marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker></defs>
+<rect width="980" height="496" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" fill="#0b0b0b" text-anchor="start" font-weight="bold">Specialists against the generalist (left); what post-processing adds (right)</text>
+<text x="20" y="52" font-size="12" fill="#2a78d6" text-anchor="start" font-weight="bold">1. Independent verification (same protocol, weighted win rate over the top 32)</text>
+<text x="238" y="94" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">Arboliva ex (early ckpt)</text>
+<rect x="250" y="82" width="134.4" height="12" fill="#9a9894"/>
+<rect x="250" y="97" width="121.52499999999999" height="12" fill="#eda100"/>
+<text x="390.4" y="92.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.538</text>
+<text x="377.525" y="107.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.486</text>
+<text x="562" y="100" font-size="11" fill="#eb6834" text-anchor="start" font-weight="bold">-0.051</text>
+<text x="238" y="132" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">Marnie&#x27;s Grimmsnarl ex</text>
+<rect x="250" y="120" width="151.60000000000002" height="12" fill="#9a9894"/>
+<rect x="250" y="135" width="163.6" height="12" fill="#2a78d6"/>
+<text x="407.6" y="130.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.606</text>
+<text x="419.6" y="145.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.654</text>
+<text x="562" y="138" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">+0.048</text>
+<text x="238" y="170" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">Hydrapple ex</text>
+<rect x="250" y="158" width="123.125" height="12" fill="#9a9894"/>
+<rect x="250" y="173" width="142.65" height="12" fill="#2a78d6"/>
+<text x="379.125" y="168.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.492</text>
+<text x="398.65" y="183.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.571</text>
+<text x="562" y="176" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">+0.078</text>
+<text x="238" y="208" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">Cynthia&#x27;s Garchomp ex</text>
+<rect x="250" y="196" width="120.3" height="12" fill="#9a9894"/>
+<rect x="250" y="211" width="145.52499999999998" height="12" fill="#eb6834"/>
+<text x="376.3" y="206.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.481</text>
+<text x="401.525" y="221.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.582</text>
+<text x="562" y="214" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">+0.101</text>
+<text x="238" y="246" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">Dragapult / Dudunsparce</text>
+<rect x="250" y="234" width="135.8" height="12" fill="#9a9894"/>
+<rect x="250" y="249" width="166.9" height="12" fill="#2a78d6"/>
+<text x="391.8" y="244.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.543</text>
+<text x="422.9" y="259.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.668</text>
+<text x="562" y="252" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">+0.124</text>
+<text x="238" y="284" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">Mega Lucario ex</text>
+<rect x="250" y="272" width="102.85" height="12" fill="#9a9894"/>
+<rect x="250" y="287" width="136.35" height="12" fill="#2a78d6"/>
+<text x="358.85" y="282.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.411</text>
+<text x="392.35" y="297.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.545</text>
+<text x="562" y="290" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">+0.134</text>
+<text x="238" y="322" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">Dragapult ex / Dusknoir</text>
+<rect x="250" y="310" width="107.875" height="12" fill="#9a9894"/>
+<rect x="250" y="325" width="144.9" height="12" fill="#2a78d6"/>
+<text x="363.875" y="320.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.431</text>
+<text x="400.9" y="335.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.580</text>
+<text x="562" y="328" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">+0.148</text>
+<text x="238" y="360" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">M Kangaskhan / Raging Bolt</text>
+<rect x="250" y="348" width="87.025" height="12" fill="#9a9894"/>
+<rect x="250" y="363" width="154.725" height="12" fill="#2a78d6"/>
+<text x="343.025" y="358.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.348</text>
+<text x="410.725" y="373.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.619</text>
+<text x="562" y="366" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">+0.271</text>
+<text x="238" y="398" font-size="11.5" fill="#0b0b0b" text-anchor="end" font-weight="normal">Dragapult ex / Blaziken</text>
+<rect x="250" y="386" width="105.5" height="12" fill="#9a9894"/>
+<rect x="250" y="401" width="198.25" height="12" fill="#2a78d6"/>
+<text x="361.5" y="396.5" font-size="10" fill="#52514e" text-anchor="start" font-weight="normal">0.422</text>
+<text x="454.25" y="411.5" font-size="10" fill="#0b0b0b" text-anchor="start" font-weight="normal">0.793</text>
+<text x="562" y="404" font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="bold">+0.371</text>
+<line x1="312.5" y1="74" x2="312.5" y2="418" stroke="#e5e4e0" stroke-width="1.0" stroke-dasharray="3 3"/>
+<text x="312.5" y="70" font-size="9.5" fill="#52514e" text-anchor="middle" font-weight="normal">0.25</text>
+<line x1="375.0" y1="74" x2="375.0" y2="418" stroke="#e5e4e0" stroke-width="1.0" stroke-dasharray="3 3"/>
+<text x="375.0" y="70" font-size="9.5" fill="#52514e" text-anchor="middle" font-weight="normal">0.50</text>
+<line x1="437.5" y1="74" x2="437.5" y2="418" stroke="#e5e4e0" stroke-width="1.0" stroke-dasharray="3 3"/>
+<text x="437.5" y="70" font-size="9.5" fill="#52514e" text-anchor="middle" font-weight="normal">0.75</text>
+<line x1="250" y1="74" x2="250" y2="418" stroke="#52514e" stroke-width="1.0"/>
+<rect x="250" y="430" width="12" height="10" fill="#9a9894"/>
+<text x="268" y="439" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">generalist, same list</text>
+<rect x="460" y="430" width="12" height="10" fill="#2a78d6"/>
+<text x="478" y="439" font-size="11" fill="#52514e" text-anchor="start" font-weight="normal">specialist</text>
+<text x="20" y="464" font-size="10.5" fill="#52514e" text-anchor="start" font-weight="normal">The 9 of 12 specialists with independent verification, measured at mid-run checkpoints rather than final ones: Arboliva fails at iteration 9,239 and reaches +0.13 to +0.30 by 44,760.</text>
+<text x="630" y="52" font-size="12" fill="#eb6834" text-anchor="start" font-weight="bold">2. Post-processing (measured on the shipped specialist)</text>
+<text x="630" y="86" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">single snapshot</text>
+<rect x="630" y="92" width="44.615384615384436" height="13" fill="#9a9894"/>
+<text x="680.6153846153844" y="103" font-size="10.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">0.7916</text>
+<text x="630" y="126" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">+ 21 hours more training</text>
+<rect x="630" y="132" width="54.999999999999964" height="13" fill="#9a9894"/>
+<text x="691.0" y="143" font-size="10.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">0.7943</text>
+<text x="630" y="166" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">prediction ensemble, K=4</text>
+<rect x="630" y="172" width="163.84615384615387" height="13" fill="#eb6834"/>
+<text x="799.8461538461538" y="183" font-size="10.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">0.8226</text>
+<text x="630" y="206" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="normal">weight average, last 64</text>
+<rect x="630" y="212" width="211.15384615384613" height="13" fill="#2a78d6"/>
+<text x="847.1538461538462" y="223" font-size="10.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">0.8349</text>
+<text x="630" y="248" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="bold">Averaging window scan</text>
+<rect x="638" y="311.23000000000025" width="54" height="20.769999999999776" fill="#bcd3f1"/>
+<text x="665" y="348" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="normal">11.6 h</text>
+<text x="665" y="303.23000000000025" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal">0.8167</text>
+<rect x="734" y="285.5000000000003" width="54" height="46.499999999999694" fill="#2a78d6"/>
+<text x="761" y="348" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="normal">23.6 h</text>
+<text x="761" y="277.5000000000003" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal">0.8250</text>
+<rect x="830" y="305.3400000000002" width="54" height="26.65999999999982" fill="#bcd3f1"/>
+<text x="857" y="348" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="normal">49.6 h</text>
+<text x="857" y="297.3400000000002" font-size="10" fill="#0b0b0b" text-anchor="middle" font-weight="normal">0.8186</text>
+<text x="630" y="374" font-size="10.5" fill="#52514e" text-anchor="start" font-weight="normal">n=8,000 per arm, paired. The ensemble costs 4x at inference,</text>
+<text x="630" y="389" font-size="10.5" fill="#52514e" text-anchor="start" font-weight="normal">the weight average costs one model. The window peaks near 24 h.</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "rank": 16,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "James Cox & Henry Chao",
+  "creators": [
+    "zoroark190",
+    "hbchao"
+  ],
+  "final_score": 1167.0,
+  "method_label": "action-abstraction-monte-carlo-xgboost",
+  "method_summary": "Action abstraction groups attack, target, and supporter choices; Monte Carlo rollouts label candidate win rates, and XGBoost scores candidates during play.",
+  "writeups": [
+    {
+      "title": "Learning to Play Pokemon TCG like a Human with Action Abstraction",
+      "subtitle": "James Cox & Henry Chao",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1788899222020",
+      "slug": "new-writeup-1788899222020",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113338,
+      "topic_id": 740263,
+      "authors": "James Cox, Henry Chao",
+      "published": "2026-09-12T23:21:56.673Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 1
+    }
+  ]
+}

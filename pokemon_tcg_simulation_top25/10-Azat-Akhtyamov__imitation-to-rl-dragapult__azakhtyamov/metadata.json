@@ -1,0 +1,29 @@
+{
+  "rank": 10,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Azat Akhtyamov",
+  "creators": [
+    "azakhtyamov"
+  ],
+  "final_score": 1195.3,
+  "method_label": "imitation-to-rl-dragapult",
+  "method_summary": "Imitation learning followed by reinforcement learning on a Dragapult agent.",
+  "writeups": [
+    {
+      "title": "[10th Place] From Imitation to RL with Dragapult",
+      "subtitle": "Multi-Stage PPO with Identity-Conditioned Imitation Learning",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1787057147099",
+      "slug": "new-writeup-1787057147099",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 110481,
+      "topic_id": 735849,
+      "authors": "Azat Akhtyamov",
+      "published": "2026-09-13T23:54:54.120Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 3
+    }
+  ]
+}

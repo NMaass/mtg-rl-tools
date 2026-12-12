@@ -1,0 +1,29 @@
+{
+  "rank": 19,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "@kdcyberdude",
+  "creators": [
+    "kdcyberdude"
+  ],
+  "final_score": 1161.5,
+  "method_label": "self-play-ppo-hidden-card-beliefs",
+  "method_summary": "PPO self-play trained a generalist across real and synthetic decks, then specialized policies on the submitted lists with hidden-card belief features.",
+  "writeups": [
+    {
+      "title": "Policy × Deck: Engineering a Competitive Pokémon TCG Agent",
+      "subtitle": "Belief-aware policy training, structured game representations, and controlled evaluation of a competitive Pokémon TCG agent.",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/building-a-competitive-pokemon-tcg-agent",
+      "slug": "building-a-competitive-pokemon-tcg-agent",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 113265,
+      "topic_id": 740179,
+      "authors": "Karandeep Singh",
+      "published": "2026-09-13T21:57:52.883Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 1
+    }
+  ]
+}

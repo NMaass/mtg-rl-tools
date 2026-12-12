@@ -1,0 +1,29 @@
+{
+  "rank": 4,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "flg",
+  "creators": [
+    "ferdinandlimburg"
+  ],
+  "final_score": 1266.1,
+  "method_label": "synchronous-self-play-ppo",
+  "method_summary": "Transformer policy trained with synchronous self-play PPO, coverage decks, and matchup-focused evaluation.",
+  "writeups": [
+    {
+      "title": "[4th] A Simple Learning Loop for a Complex Card Game",
+      "subtitle": "Teaching a Transformer to play Pokémon TCG through self-play.",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1782463123738",
+      "slug": "new-writeup-1782463123738",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 93189,
+      "topic_id": 714404,
+      "authors": "flg",
+      "published": "2026-09-13T15:29:08.063Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 9
+    }
+  ]
+}

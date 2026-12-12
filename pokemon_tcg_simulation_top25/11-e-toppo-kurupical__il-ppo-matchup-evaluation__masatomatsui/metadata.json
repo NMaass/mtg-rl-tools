@@ -1,0 +1,30 @@
+{
+  "rank": 11,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "e-toppo + kurupical",
+  "creators": [
+    "masatomatsui",
+    "kurupical"
+  ],
+  "final_score": 1194.8,
+  "method_label": "il-ppo-matchup-evaluation",
+  "method_summary": "Public-replay imitation learning supported diverse local opponents; shared training infrastructure produced PPO agents, and opponent-frequency-weighted matchup tests selected Slowking and Bronzong.",
+  "writeups": [
+    {
+      "title": "Betting on Decks We Could Measure",
+      "subtitle": "The metagame kept moving: measuring locally to choose before the leaderboard could tell us",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1787475504077",
+      "slug": "new-writeup-1787475504077",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 111361,
+      "topic_id": 737095,
+      "authors": "kurupical, e-toppo",
+      "published": "2026-09-12T08:35:30.653Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 10
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "rank": 23,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Oshbocker",
+  "creators": [
+    "oshbocker"
+  ],
+  "final_score": 1130.9,
+  "method_label": "deck-agnostic-ppo-league",
+  "method_summary": "One deck-agnostic deep reinforcement learning policy trained in a battle league, with opponent decks continually retrained to raise the bar.",
+  "writeups": [
+    {
+      "title": "Chaos Rising Tides",
+      "subtitle": "Reinforcement learning in a battle league where every retrained deck raises the bar for the rest",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/chaos-rising-tides",
+      "slug": "chaos-rising-tides",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 107668,
+      "topic_id": 731648,
+      "authors": "Oshbocker",
+      "published": "2026-09-09T16:20:12.407Z",
+      "license": "MIT",
+      "file": "writeup-01-strategy.md",
+      "graphics_count": 21
+    }
+  ]
+}

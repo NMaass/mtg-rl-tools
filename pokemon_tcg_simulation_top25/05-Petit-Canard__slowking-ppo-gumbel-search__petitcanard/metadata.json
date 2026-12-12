@@ -1,0 +1,29 @@
+{
+  "rank": 5,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Petit Canard",
+  "creators": [
+    "petitcanard"
+  ],
+  "final_score": 1257.3,
+  "method_label": "slowking-ppo-gumbel-search",
+  "method_summary": "Slowking deck with self-play PPO, matchup training, and Gumbel-based test-time search.",
+  "writeups": [
+    {
+      "title": "The Deck Is Half the Game",
+      "subtitle": "A Slowking agent: behavioural cloning, a self-play league, per-matchup specialists, and a Gumbel search rebuilt for hidden information.",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/writeups/new-writeup-1787069823045",
+      "slug": "new-writeup-1787069823045",
+      "competition": "pokemon-tcg-ai-battle-challenge-strategy",
+      "category": "strategy",
+      "writeup_id": 110516,
+      "topic_id": 735902,
+      "authors": "Petit Canard",
+      "published": "2026-08-23T18:33:53.757Z",
+      "license": "MIT",
+      "file": "writeup.md",
+      "graphics_count": 6
+    }
+  ]
+}

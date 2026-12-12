@@ -1,0 +1,29 @@
+{
+  "rank": 20,
+  "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
+  "leaderboard_url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/leaderboard",
+  "team": "Sixth Sense",
+  "creators": [
+    "conjuring92"
+  ],
+  "final_score": 1157.3,
+  "method_label": "contrastive-pretraining-ppo-specialists",
+  "method_summary": "Action-dynamics contrastive pretraining, general and specialist PPO, and deck mutation.",
+  "writeups": [
+    {
+      "title": "[20th Place] Learning to Play Pokémon TCG",
+      "subtitle": "Action-Dynamics Contrastive Pre-training, PPO Specialists and Deck Mutation",
+      "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/writeups/20th-place-learning-to-play-pokmon-tcg",
+      "slug": "20th-place-learning-to-play-pokmon-tcg",
+      "competition": "pokemon-tcg-ai-battle",
+      "category": "simulation",
+      "writeup_id": 113999,
+      "topic_id": 741272,
+      "authors": "Raja Biswas",
+      "published": "2026-09-14T11:39:09.340Z",
+      "license": null,
+      "file": "writeup.md",
+      "graphics_count": 8
+    }
+  ]
+}
