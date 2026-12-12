@@ -1,0 +1,2 @@
+# Leave new experiments local until selected explicitly.
+*.pt
